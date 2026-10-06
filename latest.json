@@ -1,0 +1,60 @@
+{
+  "id": "ZCUltimateUIMod",
+  "name": "ZC Unlocked - UI Expansion Pack I",
+  "edition": "zcunlocked-addon",
+  "channel": "beta",
+  "version": "0.4.1",
+  "tag": "v0.4.1",
+  "branch": "main",
+  "asset": "ZCUltimateUIMod_v0.4.1.zip",
+  "url": "https://github.com/EnvianMods/ZCUltimateUIMod/releases/download/v0.4.1/ZCUltimateUIMod_v0.4.1.zip",
+  "release": "https://github.com/EnvianMods/ZCUltimateUIMod/releases/tag/v0.4.1",
+  "published": "2026-10-06T07:29:39Z",
+  "sha256": "0c68a1b636959c2e203251e77e331a0c103b08ef0f25bf1f49832c59b12ac302",
+  "md5": "b425a285abff829fc95d7f16dd5abf51",
+  "size": 157325,
+  "gameBuild": "197649",
+  "platform": "Steam",
+  "author": "Envian",
+  "nexus": {
+    "game": "starwarszerocompany",
+    "modId": 301
+  },
+  "expansionFor": "ZCUnlocked",
+  "addonMarker": "ue4ss/Mods/ZCUltimateUI/addon.ini",
+  "requires": [
+    {
+      "id": "ZCUnlocked",
+      "name": "ZC Unlocked",
+      "author": "SmexyXey",
+      "minVersion": "1.4.73",
+      "required": true,
+      "url": "https://www.nexusmods.com/starwarszerocompany/mods/34",
+      "nexusModId": 34,
+      "note": "needs ZC Unlocked 1.4.73 or newer. The expansion is a ZC Unlocked add-on pack installed as its own mod (layout 2 of ZC Unlocked's drop-in add-on guide): ue4ss\\Mods\\ZCUltimateUI\\addon.ini"
+    },
+    {
+      "id": "UE4SS",
+      "name": "UE4SS for Star Wars Zero Company",
+      "minVersion": "3.0.1",
+      "url": "https://www.nexusmods.com/starwarszerocompany/mods/9",
+      "nexusModId": 9,
+      "required": true
+    },
+    {
+      "id": "SWZeroCompany",
+      "name": "STAR WARS Zero Company (Steam)",
+      "gameBuild": "197649",
+      "required": true
+    }
+  ],
+  "optional": [
+    {
+      "id": "ZCSDKRuntime",
+      "name": "ZCSDK Runtime",
+      "url": "https://github.com/EnvianMods/ZCSDK-Runtime-Release",
+      "required": false,
+      "note": "optional: its loader's log (ZCSDKLoader.log) lists every installed SDK mod, so each mod gets its own named category. Without it, the SDK mods this mod knows by name are still found from their manifest files; any other mod's parts are grouped under their content folder's name."
+    }
+  ]
+}
