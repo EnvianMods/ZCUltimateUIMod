@@ -1,19 +1,19 @@
 {
   "id": "ZCUltimateUIMod",
-  "name": "ZC Unlocked - UI Expansion Pack I",
+  "name": "ZC Unlocked UI Expansion Pack",
   "edition": "zcunlocked-addon",
   "channel": "beta",
-  "version": "0.4.1",
-  "tag": "v0.4.1",
+  "version": "0.6.1",
+  "tag": "v0.6.1",
   "branch": "main",
-  "asset": "ZCUltimateUIMod_v0.4.1.zip",
-  "url": "https://github.com/EnvianMods/ZCUltimateUIMod/releases/download/v0.4.1/ZCUltimateUIMod_v0.4.1.zip",
-  "release": "https://github.com/EnvianMods/ZCUltimateUIMod/releases/tag/v0.4.1",
-  "published": "2026-10-06T07:29:39Z",
-  "sha256": "0c68a1b636959c2e203251e77e331a0c103b08ef0f25bf1f49832c59b12ac302",
-  "md5": "b425a285abff829fc95d7f16dd5abf51",
-  "size": 157325,
-  "gameBuild": "197649",
+  "asset": "ZCUltimateUIMod_v0.6.1.zip",
+  "url": "https://github.com/EnvianMods/ZCUltimateUIMod/releases/download/v0.6.1/ZCUltimateUIMod_v0.6.1.zip",
+  "release": "https://github.com/EnvianMods/ZCUltimateUIMod/releases/tag/v0.6.1",
+  "published": "2026-12-29T02:55:06Z",
+  "sha256": "3c3c3f43a728eea7c9e0d4a197539dd233128aac86cd43406f2419ee3ab06ef3",
+  "md5": "387ce1bc32d4bee6da45d17ba2abc851",
+  "size": 359424,
+  "gameBuild": "199049",
   "platform": "Steam",
   "author": "Envian",
   "nexus": {
@@ -21,18 +21,8 @@
     "modId": 301
   },
   "expansionFor": "ZCUnlocked",
-  "addonMarker": "ue4ss/Mods/ZCUltimateUI/addon.ini",
+  "addonMarker": "SWZeroCompany/Binaries/Win64/ue4ss/Mods/ZCUltimateUI/addon.ini",
   "requires": [
-    {
-      "id": "ZCUnlocked",
-      "name": "ZC Unlocked",
-      "author": "SmexyXey",
-      "minVersion": "1.4.73",
-      "required": true,
-      "url": "https://www.nexusmods.com/starwarszerocompany/mods/34",
-      "nexusModId": 34,
-      "note": "needs ZC Unlocked 1.4.73 or newer. The expansion is a ZC Unlocked add-on pack installed as its own mod (layout 2 of ZC Unlocked's drop-in add-on guide): ue4ss\\Mods\\ZCUltimateUI\\addon.ini"
-    },
     {
       "id": "UE4SS",
       "name": "UE4SS for Star Wars Zero Company",
@@ -44,11 +34,21 @@
     {
       "id": "SWZeroCompany",
       "name": "STAR WARS Zero Company (Steam)",
-      "gameBuild": "197649",
+      "gameBuild": "199049",
       "required": true
     }
   ],
   "optional": [
+    {
+      "id": "ZCUnlocked",
+      "name": "ZC Unlocked",
+      "author": "SmexyXey",
+      "minVersion": "1.4.73",
+      "required": false,
+      "url": "https://www.nexusmods.com/starwarszerocompany/mods/34",
+      "nexusModId": 34,
+      "note": "optional: the mod runs without it. When ZC Unlocked 1.4.73 or newer is installed, the mod's addon.ini (ue4ss\\Mods\\ZCUltimateUI\\addon.ini) lists it in the ZC Unlocked Menu, and ZC Unlocked's add-on packs get their own categories."
+    },
     {
       "id": "ZCSDKRuntime",
       "name": "ZCSDK Runtime",
